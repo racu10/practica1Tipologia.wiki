@@ -18,8 +18,6 @@ practica1Tipologia
 
             │   items.py
 
-            │   items.pyc
-
             │   middlewares.py
 
             │   pipelines.py
@@ -28,11 +26,7 @@ practica1Tipologia
 
             │   settings.py
 
-            │   settings.pyc
-
             │   __init__.py
-
-            │   __init__.pyc
 
             │
 
@@ -40,9 +34,5 @@ practica1Tipologia
 
                     youtube.py
 
-                    youtube.pyc
-
                     __init__.py
-
-                    __init__.pyc
 
