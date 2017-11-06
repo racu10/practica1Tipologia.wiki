@@ -10,7 +10,7 @@ practica1Tipologia
 
         │   .gitignore
 
-        │   scrapy.cfg
+        │   scrapy.cfg -> Configuración basica del proyecto de scrapy
 
         │
 
@@ -18,13 +18,13 @@ practica1Tipologia
 
             │   items.py
 
-            │   middlewares.py
+            │   middlewares.py -> Middleware por defecto que captura las peticiones intermedias.
 
             │   pipelines.py
 
-            │   run.py
+            │   run.py -> Ejecutable para modo bash del crawler
 
-            │   settings.py
+            │   settings.py -> Configuración interna del Bot.
 
             │   __init__.py
 
@@ -32,7 +32,7 @@ practica1Tipologia
 
             └───spiders
 
-                    youtube.py
+                    youtube.py -> Crawler que captura la busqueda indicada en `self.textToSearch`
 
                     __init__.py
 
