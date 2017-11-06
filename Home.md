@@ -1,4 +1,5 @@
 practica1Tipologia
+
 └───practica1
     │   cocacola.csv
     │
